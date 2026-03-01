@@ -1,0 +1,132 @@
+{
+  "student_metadata": {
+    "name": "Deepanshu Mehta",
+    "roll_number": "230124",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-01"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini 3.1 Deep Research",
+      "model": "Gemini 3.1 Flash",
+      "provider": "Google"
+    },
+    {
+      "tool_name": "ChatGPT Deep Research",
+      "model": "o1-preview",
+      "provider": "OpenAI"
+    },
+    {
+      "tool_name": "Bohrium Deep Research",
+      "model": "Bohrium-Research-v1",
+      "provider": "Bohrium"
+    },
+    {
+      "tool_name": "Gemini",
+      "model": "Gemini 3 Flash",
+      "provider": "Google"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-01",
+      "tool_name": "Gemini 3.1 Deep Research",
+      "model": "Gemini 3.1 Flash",
+      "purpose": "Broad discovery of A* conference papers within specific syllabus units (GMM, SVM, Time-Series).",
+      "prompt": "Find research papers for Advanced ML exam (2010-2012) in GMM, SVM, or Time-Series from A* conferences. Balance academic rigor with 10-day CPU-only reproduction feasibility.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Provided an initial shortlist including DP-means (2012) and Multiple Kernel Learning (2010). It helped me focus on Unit 3 (GMMs).",
+      "student_verification": "I manually cross-checked the CORE A* conference rankings for ICML 2012 and NeurIPS 2012 to ensure they met the strict venue constraint.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT Deep Research",
+      "model": "o1-preview",
+      "purpose": "Expanding the search space specifically for methodological contributions rather than simple applications.",
+      "prompt": "Identify classical ML papers (2010-2012) from NeurIPS, ICML, AISTATS, KDD that introduce core methodological changes in SVMs or GMMs, not just applications.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "This search surfaced the Zoran & Weiss (2012) paper. It highlighted the 'Expected Patch Log Likelihood' (EPLL) as a core methodological framework.",
+      "student_verification": "I verified that the paper did not use deep learning (no CNNs/TPUs) by scanning the 'Experimental Setup' section for mention of neural networks.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-01",
+      "tool_name": "Bohrium Deep Research",
+      "model": "Bohrium-Research-v1",
+      "purpose": "Technical survey of time-series and SVM extensions to compare against GMM candidates.",
+      "prompt": "Review research papers from 2010-2012 advancing classical time series, SVM, and GMM topics like stationarity, kernel optimization, and EM variants in top-tier venues.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Provided a detailed report on 'Fast EM' and 'Non-stationary Time Series.' This helped me compare the math complexity of Unit 1 vs. Unit 3.",
+      "student_verification": "I noticed the 'Fast EM' paper suggested was a journal article from a lower tier, helping me avoid a selection error for Part A.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-01",
+      "tool_name": "Gemini",
+      "model": "Gemini 3 Flash",
+      "purpose": "Final selection through multi-factor constraint analysis.",
+      "prompt": "I have three research reports from different LLMs suggesting papers like DP-means, MKL Group Lasso, and Natural Images GMM. Based on exam constraints (A*, 2010-2012, CPU-only, GMM/SVM syllabus), which one is the strongest for both Part A selection and Part B implementation?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Synthesized findings to recommend Zoran & Weiss (2012) as the best 'prestige' choice that still fits the GMM syllabus and MacBook CPU limits.",
+      "student_verification": "I confirmed the Gaussian Mixture Model is the 'Primary Method' as required by the submission form.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 5,
+      "date": "2026-03-01",
+      "tool_name": "Gemini",
+      "model": "Gemini 3 Flash",
+      "purpose": "CPU feasibility and memory-efficient implementation planning.",
+      "prompt": "Can the 'Natural Images, GMM' (Zoran & Weiss) paper be implemented on a MacBook CPU without GPU/TPU? Create a plan that ensures convergence and handles memory limits.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Introduced the idea of pre-computing eigendecompositions to avoid matrix inversions. This was the key to making the reproduction feasible on my laptop.",
+      "student_verification": "I successfully prototyped the patch aggregation step and verified the PSNR improvement on a toy dataset.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 2,
+      "prompt": "Identify classical ML papers (2010-2012) from NeurIPS, ICML, AISTATS, KDD that introduce core methodological changes in SVMs or GMMs, not just applications.",
+      "why_important": "This prompt ensured that my selection was not just a 'system' or 'benchmark' paper, which is a grounds for disqualification in Part A."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 4,
+      "prompt": "I have three research reports from different LLMs suggesting papers like DP-means, MKL Group Lasso, and Natural Images GMM. Based on exam constraints (A*, 2010-2012, CPU-only, GMM/SVM syllabus), which one is the strongest for both Part A selection and Part B implementation?",
+      "why_important": "This served as the critical decision-making step to ensure the paper aligned perfectly with my Unit 3 (GMM) syllabus."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 5,
+      "prompt": "Can the 'Natural Images, GMM' (Zoran & Weiss) paper be implemented on a MacBook CPU without GPU/TPU? Create a plan that ensures convergence and handles memory limits.",
+      "why_important": "Directly addressed the strict 'No GPU' constraint of the exam to avoid losing marks in Part B."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 1,
+      "prompt": "Find research papers for Advanced ML exam (2010-2012) in GMM, SVM, or Time-Series from A* conferences. Balance academic rigor with 10-day CPU-only reproduction feasibility.",
+      "why_important": "Established the initial boundaries of the search based on the CORE A* conference rankings."
+    },
+    {
+      "rank": 5,
+      "interaction_id": 3,
+      "prompt": "Review research papers from 2010-2012 advancing classical time series, SVM, and GMM topics like stationarity, kernel optimization, and EM variants in top-tier venues.",
+      "why_important": "Allowed for a comparative analysis of different syllabus units before committing to GMMs."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding_acknowledged": true,
+    "signature": "Deepanshu Mehta",
+    "date": "2026-03-01"
+  }
+}
