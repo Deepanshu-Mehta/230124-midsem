@@ -1,0 +1,19 @@
+{
+  "task_tag": "Task 3.1",
+  "interactions": [
+    {
+      "prompt": "Why would spherical covariance perform worse than full covariance for image patch GMMs?",
+      "response_summary": "Spherical covariance treats all dimensions as independent with equal variance, losing spatial correlation structure.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "prompt": "Why would spherical covariance perform worse than full covariance for image patch GMMs?",
+      "why_selected": "Used to verify my hypothesis before running the ablation."
+    }
+  ],
+  "student_verification": "I verify that all LLM usage above is accurately and completely disclosed.",
+  "declaration": "All decisions including which components to ablate, the failure mode selection, and the reflection are my own. LLMs were used only for reading comprehension and debugging assistance."
+}
