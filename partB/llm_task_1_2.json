@@ -1,0 +1,19 @@
+{
+  "task_tag": "Task 1.2",
+  "interactions": [
+    {
+      "prompt": "What does stationarity mean in the context of image patch distributions?",
+      "response_summary": "The LLM explained that stationarity means the statistical properties of patches do not change with spatial location.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "prompt": "What does stationarity mean in the context of image patch distributions?",
+      "why_selected": "Helped clarify Assumption 1."
+    }
+  ],
+  "student_verification": "I verify that all LLM usage above is accurately and completely disclosed.",
+  "declaration": "All decisions including which components to ablate, the failure mode selection, and the reflection are my own. LLMs were used only for reading comprehension and debugging assistance."
+}

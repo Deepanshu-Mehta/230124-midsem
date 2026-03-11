@@ -1,0 +1,25 @@
+{
+  "task_tag": "Task 2.2",
+  "interactions": [
+    {
+      "prompt": "How does sklearn GaussianMixture.score() compute log-likelihood?",
+      "response_summary": "The LLM clarified that score() returns the per-sample average log-likelihood.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A"
+    },
+    {
+      "prompt": "What does covariance_type full mean vs diag or spherical?",
+      "response_summary": "Full means each component has its own unrestricted dxd covariance matrix.",
+      "code_used_verbatim": false,
+      "student_modification": "N/A"
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "prompt": "How does sklearn GaussianMixture.score() compute log-likelihood?",
+      "why_selected": "Critical for correct evaluation metric reporting."
+    }
+  ],
+  "student_verification": "I verify that all LLM usage above is accurately and completely disclosed.",
+  "declaration": "All decisions including which components to ablate, the failure mode selection, and the reflection are my own. LLMs were used only for reading comprehension and debugging assistance."
+}
